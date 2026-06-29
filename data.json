@@ -1,0 +1,68 @@
+{
+  "source": "Apify - grow_media/youtube-channel-video-scraper",
+  "channel_handle": "@TBPNLive",
+  "pulled_at": "2026-06-29",
+  "channel_snapshot": {
+    "channelName": "TBPN",
+    "channelDescription": "Technology's daily show.",
+    "channelJoinedDate": "2024-10-10",
+    "channelTotalVideos": 2230,
+    "channelTotalViews": 34133974,
+    "numberOfSubscribers": 124000,
+    "channelLocation": "US",
+    "isChannelVerified": true,
+    "first_video_date": "2024-10-14",
+    "first_video_title": "Venture Capital Just Changed Forever (ep1)"
+  },
+  "disambiguation_note": "The bare handle @TBPN resolves to an unrelated Magic: The Gathering channel ('The Booster Pack Network', joined 2020). All figures here are from the verified tech show channel @TBPNLive.",
+  "first_episodes": [
+    {"ep": 1, "title": "Venture Capital Just Changed Forever (ep1)", "date": "2024-10-14", "views": 5722, "likes": 120},
+    {"ep": 2, "title": "Zuck Just Killed the Apple Vision Pro (ep2)", "date": "2024-10-14", "views": 745, "likes": 7},
+    {"ep": 3, "title": "The 'Switzerland of AI' is Crazy (ep3)", "date": "2024-10-14", "views": 2555, "likes": 26},
+    {"ep": 4, "title": "Elon's Big Week (ep4)", "date": "2024-10-21", "views": 582, "likes": 10},
+    {"ep": 5, "title": "Crypto is Back Baby (ep5)", "date": "2024-10-24", "views": 532, "likes": 13},
+    {"ep": 8, "title": "Inside JD Vance's Portfolio (ep8)", "date": "2024-11-12", "views": 2677, "likes": 39},
+    {"ep": 20, "title": "How we became the fastest growing podcast (ep20)", "date": "2024-12-11", "views": 1414, "likes": 42}
+  ],
+  "top_videos": [
+    {"title": "Soham Parekh Breaks His Silence (First Interview)", "date": "2025-07-03", "views": 374543, "likes": 6187, "comments": 1224},
+    {"title": "Full Interview: Clawdbot's Peter Steinberger Makes First Public Appearance", "date": "2026-01-28", "views": 69877},
+    {"title": "Palmer Luckey: Why I Started My Own Bank", "date": "2026-02-20", "views": 65086},
+    {"title": "FULL INTERVIEW: Uber Founder Travis Kalanick is Back with a New AI Startup", "date": "2026-03-13", "views": 56147},
+    {"title": "FULL INTERVIEW: Sam Altman Responds to Anthropic's Attack Ads", "date": "2026-02-05", "views": 49539},
+    {"title": "FULL INTERVIEW: GameStop's Ryan Cohen on Why He's Buying eBay", "date": "2026-05-05", "views": 38858},
+    {"title": "FULL INTERVIEW: Alex Karp on AI, Job Loss, and the Future of Work", "date": "2026-03-12", "views": 35018},
+    {"title": "Gavin Baker: SpaceX Might Be the Greatest Company of All Time", "date": "2026-06-15", "views": 28800},
+    {"title": "Marc Andreessen on Why Apple Might Miss the Next Platform Shift", "date": "2025-08-08", "views": 26145}
+  ],
+  "timeline": [
+    {"date": "2024-10-10", "event": "YouTube channel created"},
+    {"date": "2024-10-14", "event": "Launch as 'Technology Brothers' (ep1-3)"},
+    {"date": "2025-03", "event": "Rebrand to TBPN (Technology Business Programming Network)"},
+    {"date": "2025-05-24", "event": "The Information profile (Abram Brown)"},
+    {"date": "2025-07-03", "event": "Soham Parekh interview - breakout (374k views)"},
+    {"date": "2025-09", "event": "Dylan Abruscato hired as President"},
+    {"date": "2025-12", "event": "NYSE partnership announced"},
+    {"date": "2026-04-02", "event": "OpenAI acquires TBPN"},
+    {"date": "2026-04-08", "event": "NPR national coverage"}
+  ],
+  "business": {
+    "format": "3-hour live show, weekdays 11am-2pm PT, on X + YouTube + Substack",
+    "team_size": 11,
+    "live_viewers_per_episode": 70000,
+    "target_audience": "the ~200,000 most important people in tech, business, private markets",
+    "ad_revenue_2025_usd": 5000000,
+    "ad_revenue_2026_runrate_usd": "30000000+ (some reports ~60M)",
+    "anchor_sponsor": "Ramp",
+    "acquisition": {
+      "acquirer": "OpenAI",
+      "announced": "2026-04-02",
+      "terms": "undisclosed; FT reported 'low hundreds of millions'",
+      "note": "advertising business wound down as part of the deal"
+    }
+  },
+  "founders": {
+    "John Coogan": ["Co-founded Soylent", "Co-founded Lucy (nicotine)", "EIR at Founders Fund", "250+ YouTube tech essays"],
+    "Jordi Hays": ["Co-founded Party Round/Capital (acquired by Rho, Aug 2023)", "Founded Branded/Native ad network"]
+  }
+}
